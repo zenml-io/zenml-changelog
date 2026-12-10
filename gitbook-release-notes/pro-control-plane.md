@@ -7,6 +7,17 @@ icon: clock-rotate-left
 
 Stay up to date with the latest features, improvements, and fixes in ZenML Pro.
 
+## Find or ask (2026-12-10)
+
+Find or ask is live in the ZenML Pro UI.
+
+<img src="https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/find-or-ask-light.gif" align="left" alt="Find or ask in the ZenML Pro UI" width="800">
+
+- **Find**: Press ⌘K anywhere in the UI and type a name to jump to a workspace, pipeline, run, model, artifact, deployment, chat, or bot.
+- **Ask**: Type a question and Ask moves to the top. Press ⌘↵ to send it to a bot in a side chat.
+
+***
+
 ## 0.16.7 (2026-11-26)
 
 See what's new and improved in version 0.16.7.

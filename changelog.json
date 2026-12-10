@@ -1,5 +1,19 @@
 [
   {
+    "id": 109,
+    "slug": "find-or-ask",
+    "title": "Find or ask with ⌘K",
+    "description": "Press ⌘K anywhere in the ZenML Pro UI to open Find or ask. Type a name to jump to a workspace, pipeline, run, model, artifact, deployment, chat, or bot. Type a question and Ask moves to the top: press ⌘↵ to send it to a bot in a side chat.",
+    "feature_image_url": "https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/find-or-ask-light.gif",
+    "published_at": "2026-12-10T15:00:00Z",
+    "published": true,
+    "audience": "pro",
+    "labels": [
+      "feature"
+    ],
+    "should_highlight": true
+  },
+  {
     "id": 106,
     "slug": "check-client-and-server-compatibility",
     "title": "Check client and server compatibility before upgrading",
