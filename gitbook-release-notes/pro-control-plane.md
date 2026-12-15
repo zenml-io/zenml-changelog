@@ -7,6 +7,18 @@ icon: clock-rotate-left
 
 Stay up to date with the latest features, improvements, and fixes in ZenML Pro.
 
+## New sidebar (2026-12-15)
+
+The icon rail in the ZenML Pro UI is now a sidebar.
+
+<img src="https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/sidebar-light.gif" align="left" alt="The new sidebar in the ZenML Pro UI" width="800">
+
+- **Named pages**: Every page has a labeled row. Collapse the sidebar to icons with ⌘B (Ctrl+B on Windows and Linux), or drag its edge to resize it.
+- **Workspace and project switcher**: The field in the sidebar switches workspace and project, or agent in a Kitaru workspace. That project's pages sit right under it.
+- **Infrastructure**: Stacks, components, connectors, and secrets each have a row.
+
+***
+
 ## 0.16.7 (2026-11-26)
 
 See what's new and improved in version 0.16.7.

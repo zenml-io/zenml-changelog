@@ -1,5 +1,19 @@
 [
   {
+    "id": 108,
+    "slug": "new-sidebar",
+    "title": "New sidebar with a workspace and project switcher",
+    "description": "The icon rail is now a sidebar that names every page. Collapse it to icons with ⌘B (Ctrl+B on Windows and Linux), or drag its edge to resize it. The field in the sidebar switches workspace and project, or agent in a Kitaru workspace, and that project's pages sit right under it. Stacks, components, connectors, and secrets each have a row under Infrastructure.",
+    "feature_image_url": "https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/sidebar-light.gif",
+    "published_at": "2026-12-15T18:00:00Z",
+    "published": true,
+    "audience": "pro",
+    "labels": [
+      "feature"
+    ],
+    "should_highlight": true
+  },
+  {
     "id": 106,
     "slug": "check-client-and-server-compatibility",
     "title": "Check client and server compatibility before upgrading",
