@@ -3,7 +3,7 @@
     "id": 108,
     "slug": "new-sidebar",
     "title": "New sidebar navigation, built around your project",
-    "description": "The ZenML Pro UI has a new sidebar, organized around the project you're working in. Pick a project and its pipelines, runs, models, artifacts, and deployments sit right under it. In a Kitaru workspace, the same spot holds an agent with its insights, sessions, investigations, cohorts, experiments, and evaluators. The same field switches workspaces too. Infrastructure has its own section: stacks and components in a ZenML workspace, workers and jobs in a Kitaru one. Collapse the sidebar to icons with ⌘B (Ctrl+B on Windows and Linux), or drag its edge to resize it.",
+    "description": "The ZenML Pro UI has a new sidebar, organized around the project you're working in. Pick a project and its pipelines, runs, models, artifacts, and deployments sit right under it. In a Kitaru workspace, the same spot holds an agent with its insights, sessions, investigations, cohorts, experiments, and evaluators. The same switcher changes workspaces too. Infrastructure has its own section: stacks and components in a ZenML workspace, workers and jobs in a Kitaru one. Collapse the sidebar to icons with ⌘B (Ctrl+B on Windows and Linux), or drag its edge to resize it.",
     "feature_image_url": "https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/sidebar-light.gif",
     "published_at": "2026-12-15T18:00:00Z",
     "published": true,

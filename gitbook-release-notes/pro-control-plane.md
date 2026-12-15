@@ -13,7 +13,7 @@ The ZenML Pro UI has a new sidebar, organized around the project you're working 
 
 <img src="https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/sidebar-light.gif" align="left" alt="The new sidebar navigation in the ZenML Pro UI" width="800">
 
-- **Projects first**: Pick a project and its pipelines, runs, models, artifacts, and deployments sit right under it. The same field switches workspaces too.
+- **Projects first**: Pick a project and its pipelines, runs, models, artifacts, and deployments sit right under it. The same switcher changes workspaces too.
 - **Agents in Kitaru**: In a Kitaru workspace, the same spot holds an agent with its insights, sessions, investigations, cohorts, experiments, and evaluators.
 - **Infrastructure**: Its own section, with stacks and components in a ZenML workspace, and workers and jobs in a Kitaru one.
 - **Collapse and resize**: Collapse the sidebar to icons with ⌘B (Ctrl+B on Windows and Linux), or drag its edge to resize it.
