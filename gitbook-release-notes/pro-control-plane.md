@@ -7,15 +7,16 @@ icon: clock-rotate-left
 
 Stay up to date with the latest features, improvements, and fixes in ZenML Pro.
 
-## New sidebar (2026-12-15)
+## New sidebar navigation (2026-12-15)
 
-The icon rail in the ZenML Pro UI is now a sidebar.
+The ZenML Pro UI has a new sidebar, organized around the project you're working in.
 
-<img src="https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/sidebar-light.gif" align="left" alt="The new sidebar in the ZenML Pro UI" width="800">
+<img src="https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/sidebar-light.gif" align="left" alt="The new sidebar navigation in the ZenML Pro UI" width="800">
 
-- **Named pages**: Every page has a labeled row. Collapse the sidebar to icons with ⌘B (Ctrl+B on Windows and Linux), or drag its edge to resize it.
-- **Workspace and project switcher**: The field in the sidebar switches workspace and project, or agent in a Kitaru workspace. That project's pages sit right under it.
-- **Infrastructure**: In a ZenML workspace, stacks and components each have a row.
+- **Projects first**: Pick a project and its pipelines, runs, models, artifacts, and deployments sit right under it. The same field switches workspaces too.
+- **Agents in Kitaru**: In a Kitaru workspace, the same spot holds an agent with its insights, sessions, investigations, cohorts, experiments, and evaluators.
+- **Infrastructure**: Its own section, with stacks and components in a ZenML workspace, and workers and jobs in a Kitaru one.
+- **Collapse and resize**: Collapse the sidebar to icons with ⌘B (Ctrl+B on Windows and Linux), or drag its edge to resize it.
 
 ***
 
