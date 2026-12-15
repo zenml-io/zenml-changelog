@@ -15,7 +15,7 @@ The icon rail in the ZenML Pro UI is now a sidebar.
 
 - **Named pages**: Every page has a labeled row. Collapse the sidebar to icons with ⌘B (Ctrl+B on Windows and Linux), or drag its edge to resize it.
 - **Workspace and project switcher**: The field in the sidebar switches workspace and project, or agent in a Kitaru workspace. That project's pages sit right under it.
-- **Infrastructure**: In a ZenML workspace, stacks, components, connectors, and secrets each have a row.
+- **Infrastructure**: In a ZenML workspace, stacks and components each have a row.
 
 ***
 
