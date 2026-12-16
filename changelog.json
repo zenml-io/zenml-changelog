@@ -5,7 +5,21 @@
     "title": "New sidebar navigation, built around your project",
     "description": "The ZenML Pro UI has a new sidebar, organized around the project you're working in. Pick a project and its pipelines, runs, models, artifacts, and deployments sit right under it. In a Kitaru workspace, the same spot holds an agent with its insights, sessions, investigations, cohorts, experiments, and evaluators. The same switcher changes workspaces too. Infrastructure has its own section: stacks and components in a ZenML workspace, workers and jobs in a Kitaru one. Collapse the sidebar to icons with ⌘B (Ctrl+B on Windows and Linux), or drag its edge to resize it.",
     "feature_image_url": "https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/sidebar-light.gif",
-    "published_at": "2026-12-15T18:00:00Z",
+    "published_at": "2026-12-16T15:55:00Z",
+    "published": true,
+    "audience": "pro",
+    "labels": [
+      "feature"
+    ],
+    "should_highlight": true
+  },
+  {
+    "id": 107,
+    "slug": "find-or-ask",
+    "title": "Find or ask with ⌘K",
+    "description": "Press ⌘K (Ctrl+K on Windows and Linux) anywhere in the ZenML Pro UI to open Find or ask. Type a name to jump to a workspace, pipeline, run, model, artifact, deployment, chat, or bot. Type a question and Ask moves to the top: press Enter to send it to a bot in a side chat. ⌘↵ or Ctrl+↵ sends any query to Ask.",
+    "feature_image_url": "https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/find-or-ask-light.gif",
+    "published_at": "2026-12-15T14:39:00Z",
     "published": true,
     "audience": "pro",
     "labels": [

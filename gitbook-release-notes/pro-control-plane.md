@@ -7,7 +7,7 @@ icon: clock-rotate-left
 
 Stay up to date with the latest features, improvements, and fixes in ZenML Pro.
 
-## New sidebar navigation (2026-12-15)
+## New sidebar navigation (2026-12-16)
 
 The ZenML Pro UI has a new sidebar, organized around the project you're working in.
 
@@ -17,6 +17,17 @@ The ZenML Pro UI has a new sidebar, organized around the project you're working 
 - **Agents in Kitaru**: In a Kitaru workspace, the same spot holds an agent with its insights, sessions, investigations, cohorts, experiments, and evaluators.
 - **Infrastructure**: Its own section, with stacks and components in a ZenML workspace, and workers and jobs in a Kitaru one.
 - **Collapse and resize**: Collapse the sidebar to icons with ⌘B (Ctrl+B on Windows and Linux), or drag its edge to resize it.
+
+***
+
+## Find or ask (2026-12-15)
+
+Find or ask is live in the ZenML Pro UI.
+
+<img src="https://public-flavor-logos.s3.eu-central-1.amazonaws.com/whats_new/find-or-ask-light.gif" align="left" alt="Find or ask in the ZenML Pro UI" width="800">
+
+- **Find**: Press ⌘K (Ctrl+K on Windows and Linux) anywhere in the UI and type a name to jump to a workspace, pipeline, run, model, artifact, deployment, chat, or bot.
+- **Ask**: Type a question and Ask moves to the top. Press Enter to send it to a bot in a side chat. ⌘↵ or Ctrl+↵ sends any query to Ask.
 
 ***
 
