@@ -289,6 +289,15 @@
           "previous_tag": "0.94.6",
           "source_repo": "zenml-io/zenml"
         },
+        "zenml-io/zenml#4520": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 4520,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
         "zenml-io/zenml#4523": {
           "current_tag": "0.95.0",
           "first_consumed_at": "2026-06-17T15:11:33.764984+00:00",
@@ -1180,6 +1189,15 @@
           "previous_tag": "0.96.4",
           "source_repo": "zenml-io/zenml"
         },
+        "zenml-io/zenml#5271": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5271,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
         "zenml-io/zenml#5272": {
           "current_tag": "0.98.0",
           "first_consumed_at": "2026-10-14T08:51:30.462426+00:00",
@@ -1513,6 +1531,15 @@
           "previous_tag": "0.98.1",
           "source_repo": "zenml-io/zenml"
         },
+        "zenml-io/zenml#5452": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5452,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
         "zenml-io/zenml#5456": {
           "current_tag": "0.99.0",
           "first_consumed_at": "2026-11-19T17:26:33.047972+00:00",
@@ -1520,6 +1547,168 @@
           "number": 5456,
           "origin": "automation",
           "previous_tag": "0.98.1",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5469": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5469,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5477": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5477,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5478": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5478,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5480": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5480,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5483": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5483,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5500": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5500,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5505": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5505,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5512": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5512,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5516": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5516,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5520": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5520,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5522": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5522,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5524": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5524,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5527": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5527,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5528": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5528,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5538": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5538,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5542": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5542,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5550": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5550,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
+        },
+        "zenml-io/zenml#5552": {
+          "current_tag": "0.100.0",
+          "first_consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "first_consumed_by_release_tag": "0.100.0",
+          "number": 5552,
+          "origin": "automation",
+          "previous_tag": "0.99.0",
           "source_repo": "zenml-io/zenml"
         },
         "zenml-io/zenml-dashboard#1084": {
@@ -1850,12 +2039,43 @@
           ],
           "previous_tag": "0.98.1",
           "source_repo": "zenml-io/zenml"
+        },
+        {
+          "consumed_at": "2026-12-17T18:12:35.985268+00:00",
+          "consumed_by_release_tag": "0.100.0",
+          "current_tag": "0.100.0",
+          "origin": "automation",
+          "pr_keys": [
+            "zenml-io/zenml#4520",
+            "zenml-io/zenml#5271",
+            "zenml-io/zenml#5452",
+            "zenml-io/zenml#5469",
+            "zenml-io/zenml#5477",
+            "zenml-io/zenml#5478",
+            "zenml-io/zenml#5480",
+            "zenml-io/zenml#5483",
+            "zenml-io/zenml#5500",
+            "zenml-io/zenml#5505",
+            "zenml-io/zenml#5512",
+            "zenml-io/zenml#5516",
+            "zenml-io/zenml#5520",
+            "zenml-io/zenml#5522",
+            "zenml-io/zenml#5524",
+            "zenml-io/zenml#5527",
+            "zenml-io/zenml#5528",
+            "zenml-io/zenml#5538",
+            "zenml-io/zenml#5542",
+            "zenml-io/zenml#5550",
+            "zenml-io/zenml#5552"
+          ],
+          "previous_tag": "0.99.0",
+          "source_repo": "zenml-io/zenml"
         }
       ],
       "markdown_file": "gitbook-release-notes/server-sdk.md",
       "trigger_repo": "zenml-io/zenml"
     }
   },
-  "updated_at": "2026-11-26T13:22:37.761630+00:00",
+  "updated_at": "2026-12-17T18:12:35.985423+00:00",
   "version": 1
 }
