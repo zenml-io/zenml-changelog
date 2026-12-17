@@ -1,5 +1,61 @@
 [
   {
+    "id": 111,
+    "slug": "run-workloads-on-more-platforms",
+    "title": "Run workloads on more platforms",
+    "description": "Run ZenML steps as Hugging Face Jobs, use isolated Kubernetes steps with their configured service accounts, and connect to GCP through target service accounts. SageMaker deployment support and more consistent use of stack defaults make it easier to run and deploy workloads across your infrastructure.",
+    "published_at": "2026-12-17T18:09:46Z",
+    "published": true,
+    "audience": "oss",
+    "labels": [
+      "breaking change",
+      "bugfix",
+      "improvement"
+    ],
+    "feature_image_url": "",
+    "video_url": "",
+    "learn_more_url": "https://example.com/REPLACE-ME",
+    "docs_url": "https://docs.zenml.io/REPLACE-ME",
+    "should_highlight": false
+  },
+  {
+    "id": 110,
+    "slug": "get-more-insight-into-runs-and-models",
+    "title": "Get more insight into runs and models",
+    "description": "Inspect and compare pipeline runs from the CLI, and track model-version producers, stage changes, and deployed artifacts. Improvements to run polling and MLflow model-version filters make it easier to get useful results, while the `zenml_mcp` package brings the local MCP server tools in line with the hosted server.",
+    "published_at": "2026-12-17T18:09:46Z",
+    "published": true,
+    "audience": "oss",
+    "labels": [
+      "bugfix",
+      "improvement"
+    ],
+    "feature_image_url": "",
+    "video_url": "",
+    "learn_more_url": "https://example.com/REPLACE-ME",
+    "docs_url": "https://docs.zenml.io/REPLACE-ME",
+    "should_highlight": false
+  },
+  {
+    "id": 109,
+    "slug": "improve-workspace-and-server-reliability",
+    "title": "Improve workspace and server reliability",
+    "description": "Workspace role changes and first-time organization setup are handled more smoothly, and users’ default project details are better protected. Server startup, Helm upgrades, pipeline-run handling, database compatibility, and dependency security also receive reliability improvements.",
+    "published_at": "2026-12-17T18:09:46Z",
+    "published": true,
+    "audience": "oss",
+    "labels": [
+      "breaking change",
+      "bugfix",
+      "improvement"
+    ],
+    "feature_image_url": "",
+    "video_url": "",
+    "learn_more_url": "https://example.com/REPLACE-ME",
+    "docs_url": "https://docs.zenml.io/REPLACE-ME",
+    "should_highlight": false
+  },
+  {
     "id": 108,
     "slug": "new-sidebar",
     "title": "New sidebar navigation, built around your project",
