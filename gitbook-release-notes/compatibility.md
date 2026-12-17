@@ -28,24 +28,25 @@ layout:
 
 Rows are the client version: the `zenml` package your team runs, including the one in your snapshot images. Columns are the server version. Versions are grouped by minor release (0.98 covers 0.98.0, 0.98.1, and so on). ✅ works. ⚠️ works, except for the listed breaking points. ❌ does not work because of the listed hard breaks: upgrade the client together with the server. – the client is newer than the server, which is not supported. A breaking point from a patch release (such as 0.94.3) doesn't show for clients of that same minor release; check its Since column.
 
-| Client ↓ / Server → | 0.80 | 0.81 | 0.82 | 0.83 | 0.84 | 0.85 | 0.90 | 0.91 | 0.92 | 0.93 | 0.94 | 0.95 | 0.96 | 0.97 | 0.98 | 0.99 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **0.80** | ✅ | ✅ | ✅ | ❌ H1 | ❌ H1 | ❌ H1 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 |
-| **0.81** | – | ✅ | ✅ | ❌ H1 | ❌ H1 | ❌ H1 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 |
-| **0.82** | – | – | ✅ | ❌ H1 | ❌ H1 | ❌ H1 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 |
-| **0.83** | – | – | – | ✅ | ✅ | ⚠️ E1 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 |
-| **0.84** | – | – | – | – | ✅ | ⚠️ E1 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 |
-| **0.85** | – | – | – | – | – | ✅ | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 |
-| **0.90** | – | – | – | – | – | – | ✅ | ✅ | ⚠️ E2 | ⚠️ E2–E4 | ⚠️ E2–E7 | ⚠️ E2–E8 | ⚠️ E2–E8 | ⚠️ E2–E9 | ⚠️ E2–E9 | ⚠️ E2–E10 |
-| **0.91** | – | – | – | – | – | – | – | ✅ | ⚠️ E2 | ⚠️ E2–E4 | ⚠️ E2–E7 | ⚠️ E2–E8 | ⚠️ E2–E8 | ⚠️ E2–E9 | ⚠️ E2–E9 | ⚠️ E2–E10 |
-| **0.92** | – | – | – | – | – | – | – | – | ✅ | ⚠️ E3–E4 | ⚠️ E3–E7 | ⚠️ E3–E8 | ⚠️ E3–E8 | ⚠️ E3–E9 | ⚠️ E3–E9 | ⚠️ E3–E10 |
-| **0.93** | – | – | – | – | – | – | – | – | – | ✅ | ⚠️ E5–E7 | ⚠️ E5–E8 | ⚠️ E5–E8 | ⚠️ E5–E9 | ⚠️ E5–E9 | ⚠️ E5–E10 |
-| **0.94** | – | – | – | – | – | – | – | – | – | – | ✅ | ⚠️ E8 | ⚠️ E8 | ⚠️ E8–E9 | ⚠️ E8–E9 | ⚠️ E8–E10 |
-| **0.95** | – | – | – | – | – | – | – | – | – | – | – | ✅ | ✅ | ⚠️ E9 | ⚠️ E9 | ⚠️ E9–E10 |
-| **0.96** | – | – | – | – | – | – | – | – | – | – | – | – | ✅ | ⚠️ E9 | ⚠️ E9 | ⚠️ E9–E10 |
-| **0.97** | – | – | – | – | – | – | – | – | – | – | – | – | – | ✅ | ✅ | ⚠️ E10 |
-| **0.98** | – | – | – | – | – | – | – | – | – | – | – | – | – | – | ✅ | ⚠️ E10 |
-| **0.99** | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | ✅ |
+| Client ↓ / Server → | 0.80 | 0.81 | 0.82 | 0.83 | 0.84 | 0.85 | 0.90 | 0.91 | 0.92 | 0.93 | 0.94 | 0.95 | 0.96 | 0.97 | 0.98 | 0.99 | 0.100 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **0.80** | ✅ | ✅ | ✅ | ❌ H1 | ❌ H1 | ❌ H1 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 |
+| **0.81** | – | ✅ | ✅ | ❌ H1 | ❌ H1 | ❌ H1 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 |
+| **0.82** | – | – | ✅ | ❌ H1 | ❌ H1 | ❌ H1 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 | ❌ H1–H2 |
+| **0.83** | – | – | – | ✅ | ✅ | ⚠️ E1 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 |
+| **0.84** | – | – | – | – | ✅ | ⚠️ E1 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 |
+| **0.85** | – | – | – | – | – | ✅ | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 | ❌ H2 |
+| **0.90** | – | – | – | – | – | – | ✅ | ✅ | ⚠️ E2 | ⚠️ E2–E4 | ⚠️ E2–E7 | ⚠️ E2–E8 | ⚠️ E2–E8 | ⚠️ E2–E9 | ⚠️ E2–E9 | ⚠️ E2–E10 | ⚠️ E2–E10 |
+| **0.91** | – | – | – | – | – | – | – | ✅ | ⚠️ E2 | ⚠️ E2–E4 | ⚠️ E2–E7 | ⚠️ E2–E8 | ⚠️ E2–E8 | ⚠️ E2–E9 | ⚠️ E2–E9 | ⚠️ E2–E10 | ⚠️ E2–E10 |
+| **0.92** | – | – | – | – | – | – | – | – | ✅ | ⚠️ E3–E4 | ⚠️ E3–E7 | ⚠️ E3–E8 | ⚠️ E3–E8 | ⚠️ E3–E9 | ⚠️ E3–E9 | ⚠️ E3–E10 | ⚠️ E3–E10 |
+| **0.93** | – | – | – | – | – | – | – | – | – | ✅ | ⚠️ E5–E7 | ⚠️ E5–E8 | ⚠️ E5–E8 | ⚠️ E5–E9 | ⚠️ E5–E9 | ⚠️ E5–E10 | ⚠️ E5–E10 |
+| **0.94** | – | – | – | – | – | – | – | – | – | – | ✅ | ⚠️ E8 | ⚠️ E8 | ⚠️ E8–E9 | ⚠️ E8–E9 | ⚠️ E8–E10 | ⚠️ E8–E10 |
+| **0.95** | – | – | – | – | – | – | – | – | – | – | – | ✅ | ✅ | ⚠️ E9 | ⚠️ E9 | ⚠️ E9–E10 | ⚠️ E9–E10 |
+| **0.96** | – | – | – | – | – | – | – | – | – | – | – | – | ✅ | ⚠️ E9 | ⚠️ E9 | ⚠️ E9–E10 | ⚠️ E9–E10 |
+| **0.97** | – | – | – | – | – | – | – | – | – | – | – | – | – | ✅ | ✅ | ⚠️ E10 | ⚠️ E10 |
+| **0.98** | – | – | – | – | – | – | – | – | – | – | – | – | – | – | ✅ | ⚠️ E10 | ⚠️ E10 |
+| **0.99** | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | ✅ | ✅ |
+| **0.100** | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | ✅ |
 
 ## Breaking points
 
@@ -72,6 +73,7 @@ Before you upgrade, read every row between the version you run and the one you w
 
 | Release | Status | Server impact on existing clients | Client upgrade notes |
 | --- | --- | --- | --- |
+| 0.100.0 | ✅ Compatible | None known. The release introduces no known server-side API or data changes that affect older clients. | Upgrading the client requires OpenTelemetry versions at or above 1.45.2; adjust environment pins that conflict. The upgraded client honors stored stack defaults and changes service-account and privileged-mode behavior for isolated Kubernetes steps in dynamic pipelines. |
 | 0.99.0 | ⚠️ Exceptions (E10) | Older clients remain usable. ZenML Pro only: server RBAC now requires `attach` in addition to `read` when new or updated stacks or components reference existing stack components or service connectors, so custom roles that grant only `read` are denied those operations. OSS servers are unaffected. | – |
 | 0.98.1 | ✅ Compatible | None known. | – |
 | 0.98.0 | ✅ Compatible | None known. | The LangChain integration now accepts `langchain>=0.3.5,<1.0` instead of a fixed 0.3.0 pin. |

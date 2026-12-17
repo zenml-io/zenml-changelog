@@ -7,6 +7,47 @@ icon: clock-rotate-left
 
 Stay up to date with the latest features, improvements, and fixes in ZenML OSS.
 
+## 0.100.0 (2026-12-17)
+
+See what's new and improved in version 0.100.0.
+
+<img src="https://public-flavor-logos.s3.eu-central-1.amazonaws.com/projects/24.jpg" align="left" alt="ZenML 0.100.0" width="800">
+
+### Breaking Changes
+
+* When a stack has multiple step operators, experiment trackers, alerters, or sandboxes, runtime execution now uses the stack’s configured default instead of the component created first. If you relied on creation order, set the intended default with `zenml stack set-default` or when registering/updating the stack. [PR #5478](https://github.com/zenml-io/zenml/pull/5478)
+* Isolated steps in dynamic Kubernetes pipelines now use `step_pod_service_account_name` and honor the `privileged` setting. If those steps need specific permissions, configure an appropriate step pod service account. [PR #5512](https://github.com/zenml-io/zenml/pull/5512)
+* ZenML now requires OpenTelemetry API/SDK 1.45.2 or newer and instrumentation 0.66b2 or newer. Upgrade any environment that pins older OpenTelemetry versions. [PR #5505](https://github.com/zenml-io/zenml/pull/5505)
+
+- **ZenML MCP server package**: The ZenML MCP server is now available in the ZenML repository as the top-level `zenml_mcp` package. The local server and ZenML’s hosted MCP server can share the same tools and improvements, including clearer errors and read-only hints. [PR #5483](https://github.com/zenml-io/zenml/pull/5483)
+- **Hugging Face Jobs step operator**: Run individual ZenML pipeline steps as Hugging Face Jobs on CPU or GPU infrastructure. The `huggingface` integration submits and manages the jobs through the Hugging Face Jobs API. [PR #4520](https://github.com/zenml-io/zenml/pull/4520)
+- **SageMaker model deployment**: The new `sagemaker` model deployer flavor deploys models to SageMaker real-time endpoints. Register it with `zenml model-deployer register <NAME> --flavor=sagemaker --role=<EXECUTION_ROLE_ARN>` and use `sagemaker_model_deployer_step(...)` to deploy scikit-learn or MLflow registry models. [PR #5524](https://github.com/zenml-io/zenml/pull/5524)
+- **Pipeline run inspection and comparison commands**: Use `zenml pipeline runs describe` to view a run summary, or `zenml pipeline runs compare` to compare parameters and metrics across runs. Both commands offer structured table, JSON, and YAML output for people and coding agents. [PR #5500](https://github.com/zenml-io/zenml/pull/5500)
+- **GCP connectors for target service accounts**: GCP connectors using implicit authentication can now specify a `target_principal` to impersonate a chosen service account. This lets connectors use different Google service accounts on the same GKE cluster, with short-lived credentials issued through the server’s Application Default Credentials. [PR #5522](https://github.com/zenml-io/zenml/pull/5522)
+- **Model version and deployment lineage**: Model versions now record the run that produced them, and stage transitions record who made the change and which version was replaced. You can also query artifacts associated with a model version to see what a deployment serves. [PR #5528](https://github.com/zenml-io/zenml/pull/5528)
+- **Opt-in generated fuzz testing**: Maintainers can run generated tests for filter models, CLI argument parsing, and eight authenticated REST API operations. The opt-in suites support SQLite and MySQL 8.0 and preserve replayable failure evidence and Hypothesis corpora. [PR #5271](https://github.com/zenml-io/zenml/pull/5271)
+- **Optional server startup probe**: The server Helm deployment can now use an opt-in startup probe on `/health`. Configure it under `server.startupProbe` to give slow-starting servers more time to become ready before liveness checks can restart them; it is disabled by default. [PR #5452](https://github.com/zenml-io/zenml/pull/5452)
+- **ZenML Pro server identity setup**: A ZenML Pro server can now start without an organization configured and learn its organization and names from ZenML Pro at startup or the first sign-in. Sign-in is tied to the server’s workspace, and the server rejects an authorization response for a different workspace. [PR #5516](https://github.com/zenml-io/zenml/pull/5516)
+- **Private default project information**: User endpoints now return `null` for `default_project_id`, so other users can’t see your default project. Call `GET /api/v1/current-user` to retrieve your own default project. [PR #5550](https://github.com/zenml-io/zenml/pull/5550)
+
+<details>
+<summary>Fixed</summary>
+
+- **External admin role synchronization**: Logging in to a ZenML Pro workspace no longer fails when ZenML Pro removes superuser status from the workspace’s only local admin. The last-admin demotion check now applies only when user accounts are managed locally, allowing externally managed roles to synchronize. [PR #5477](https://github.com/zenml-io/zenml/pull/5477)
+- **Failed dynamic pipeline init hooks**: A dynamic pipeline run now ends with a `failed` status when its init hook fails, instead of remaining `running` while the orchestrator restarts. [PR #5469](https://github.com/zenml-io/zenml/pull/5469)
+- **Concurrent run creation on MariaDB**: Creating runs concurrently for the same pipeline no longer fails with a record-changed error on MariaDB with snapshot isolation enabled. [PR #5520](https://github.com/zenml-io/zenml/pull/5520)
+- **MLflow model version date filters**: The `created_after` and `created_before` filters in `MLFlowModelRegistry.list_model_versions` now correctly filter versions by creation date. [PR #5527](https://github.com/zenml-io/zenml/pull/5527)
+- **Model registry `-m` option**: `zenml model-registry models list-versions` no longer assigns `-m` to both `--model-uri` and `--metadata`. The short option now works for `--metadata`, and `--model-uri` can be used without a conflicting short flag. [PR #5542](https://github.com/zenml-io/zenml/pull/5542)
+- **Consistent generated Helm secrets**: A Helm chart render now reuses the same generated JWT key and OAuth2 client secret across the server Secret, migration Secret, and pod checksum. This prevents the first upgrade from restarting the server because those values differed. [PR #5538](https://github.com/zenml-io/zenml/pull/5538)
+- **Lower-overhead synchronous run waits**: While a run is active, synchronous waits now poll the status endpoint rather than fetching the full run on every check. ZenML fetches the full run when it finishes, reducing repeated response data when request deduplication is enabled. [PR #5552](https://github.com/zenml-io/zenml/pull/5552)
+- **`cachetools` 8 compatibility**: The `server` extra now allows `cachetools` versions below 9, including 8.0.0. This avoids installation conflicts with other packages that require cachetools 8. [PR #5480](https://github.com/zenml-io/zenml/pull/5480)
+
+</details>
+
+[View full release on GitHub](https://github.com/zenml-io/zenml/releases/tag/0.100.0)
+
+***
+
 ## 0.99.0 (2026-11-19)
 
 See what's new and improved in version 0.99.0.
