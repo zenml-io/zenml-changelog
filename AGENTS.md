@@ -22,6 +22,8 @@ Do not commit generated investigation/review/plan outputs from `docs/investigati
 
 Carry authorized work through implementation, relevant validation, and final review. Make routine, reversible decisions from the available context. Ask only when missing information materially changes the outcome, and complete independent work while awaiting an answer.
 
+Review and complete `Changelog widget:` PRs with the `review-changelog` skill (`.claude/skills/review-changelog/SKILL.md`): fix the entries on the PR branch instead of leaving review comments.
+
 Explicit user instructions take precedence over repository skill guidelines. Skills describe procedures; they do not independently authorize commits, pushes, merges, uploads, or live provider calls. Honor authorization already given in the current task without asking again.
 
 If a repository instruction blocks authorized work, identify the exact file and rule, explain the conflict, and complete any independent work that can proceed.
