@@ -1,21 +1,57 @@
 [
   {
+    "id": 114,
+    "slug": "huggingface-jobs-step-operator",
+    "title": "Hugging Face Jobs step operator",
+    "description": "Run individual pipeline steps as Hugging Face Jobs on CPU or GPU infrastructure. The step operator ships with the `huggingface` integration and submits and manages the jobs for you.",
+    "published_at": "2026-12-17T18:09:46Z",
+    "published": true,
+    "audience": "oss",
+    "labels": [
+      "feature"
+    ],
+    "should_highlight": false
+  },
+  {
+    "id": 113,
+    "slug": "sagemaker-model-deployer",
+    "title": "SageMaker model deployer",
+    "description": "Deploy models to SageMaker real-time endpoints with the new `sagemaker` model deployer flavor. It works with scikit-learn models and models from the MLflow model registry.",
+    "published_at": "2026-12-17T18:09:46Z",
+    "published": true,
+    "audience": "oss",
+    "labels": [
+      "feature"
+    ],
+    "should_highlight": false
+  },
+  {
+    "id": 112,
+    "slug": "gcp-target-service-accounts",
+    "title": "GCP connectors can use target service accounts",
+    "description": "GCP service connectors that use implicit authentication can now impersonate a chosen service account with `target_principal`. Connectors on the same GKE cluster can use different Google service accounts, with short-lived credentials.",
+    "published_at": "2026-12-17T18:09:46Z",
+    "published": true,
+    "audience": "oss",
+    "labels": [
+      "improvement"
+    ],
+    "docs_url": "https://docs.zenml.io/stacks/service-connectors/connector-types/gcp-service-connector",
+    "should_highlight": false
+  },
+  {
     "id": 111,
-    "slug": "run-workloads-on-more-platforms",
-    "title": "Run workloads on more platforms",
-    "description": "Run ZenML steps as Hugging Face Jobs, use isolated Kubernetes steps with their configured service accounts, and connect to GCP through target service accounts. SageMaker deployment support and more consistent use of stack defaults make it easier to run and deploy workloads across your infrastructure.",
+    "slug": "stack-defaults-at-runtime",
+    "title": "Stack defaults now apply at runtime",
+    "description": "When a stack has several step operators, experiment trackers, alerters or sandboxes, runs now use the stack's configured default instead of the first one created. Set it with `zenml stack set-default`. Isolated steps in dynamic Kubernetes pipelines now use `step_pod_service_account_name` and honor the `privileged` setting.",
     "published_at": "2026-12-17T18:09:46Z",
     "published": true,
     "audience": "oss",
     "labels": [
       "breaking change",
-      "bugfix",
       "improvement"
     ],
-    "feature_image_url": "",
-    "video_url": "",
-    "learn_more_url": "https://example.com/REPLACE-ME",
-    "docs_url": "https://docs.zenml.io/REPLACE-ME",
+    "docs_url": "https://docs.zenml.io/stacks/stack-components/orchestrators/kubernetes",
     "should_highlight": false
   },
   {
@@ -30,10 +66,7 @@
       "bugfix",
       "improvement"
     ],
-    "feature_image_url": "",
-    "video_url": "",
-    "learn_more_url": "https://example.com/REPLACE-ME",
-    "docs_url": "https://docs.zenml.io/REPLACE-ME",
+    "docs_url": "https://docs.zenml.io/user-guides/tutorial/fetching-pipelines",
     "should_highlight": false
   },
   {
@@ -43,16 +76,12 @@
     "description": "Workspace role changes and first-time organization setup are handled more smoothly, and users’ default project details are better protected. Server startup, Helm upgrades, pipeline-run handling, database compatibility, and dependency security also receive reliability improvements.",
     "published_at": "2026-12-17T18:09:46Z",
     "published": true,
-    "audience": "oss",
+    "audience": "all",
     "labels": [
       "breaking change",
       "bugfix",
       "improvement"
     ],
-    "feature_image_url": "",
-    "video_url": "",
-    "learn_more_url": "https://example.com/REPLACE-ME",
-    "docs_url": "https://docs.zenml.io/REPLACE-ME",
     "should_highlight": false
   },
   {
